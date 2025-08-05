@@ -1,0 +1,70 @@
+.formContainer {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    height: 400px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 200px;
+    margin-bottom: auto;
+    background-color: #7FCFFF;
+    box-shadow: 0 0 20px black;
+    color: #1B1B1B;
+    border-radius: 20px;
+    gap: 1px;
+}
+
+.input {
+    margin-top: 10px;
+    margin-bottom: auto;
+    font-family: "DM Sans", sans-serif;
+    margin-left: auto;
+    margin-right: auto;
+   border: 1px solid #7FCFFF; 
+   border-radius: 20px; 
+   background: #1B1B1B !important;
+   outline: none; 
+   height: 50px; 
+   width: 500px; 
+   color: #7FCFFF; 
+   font-size: 25px; 
+   padding-left: 10px;
+}
+
+.input:focus {
+  color: #cccccc;
+  border: 1px solid #cccccc
+}
+
+.p {
+    margin-left: 45px;
+    margin-top: auto;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.submitBut {
+    margin-top: 10px;
+    margin-bottom: auto;
+  margin-left: auto;
+  margin-right: auto;
+  width: 150px;
+  height: 50px;
+  color: #7FCFFF;
+  background-color: #1B1B1B;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  border: 0px;
+    transition: transform ease-in-out 0.4s;
+}
+
+.submitBut:hover {
+  transform: scale(1.1);
+}
+
+.submitBut:active {
+  transition: 0s;
+  background-color: #99C3FF;
+  color: #1B1B1B;
+}

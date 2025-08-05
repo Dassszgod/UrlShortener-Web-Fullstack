@@ -1,0 +1,51 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.layoutContainer {
+    position: relative;
+    margin-top: 0px;
+    width:100%;
+    background-color: #7FCFFF;
+    color: #1B1B1B;
+    height: 50px;
+    box-shadow: 0 0 20px black;
+    padding-left: 10px;
+}
+
+.layoutContainer h1 {
+    position: absolute;
+    margin-top: 3px;
+}
+
+.layoutContainer nav {
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 15px;
+}
+
+.layoutContainer ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.layoutContainer a {
+  text-decoration: none;     
+  color: inherit;            
+  font-weight: bold;          
+}
+
+.layoutContainer a:hover {
+  text-decoration: underline; 
+}
+
+
+.layoutContainer p {
+    position: absolute;
+    margin-top: 10px;
+    font-size: 25px;
+    font-weight: bold;
+    right: 20px;
+}
